@@ -14,3 +14,4 @@ Download [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-d
 ## Download and install
 * IntelliJ Community https://www.jetbrains.com/idea/download/
 * GradleRIO https://github.com/Open-RIO/GradleRIO
+* Github Desktop (get after getting Github account) https://desktop.github.com/
