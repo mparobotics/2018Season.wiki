@@ -13,5 +13,6 @@ Download [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-d
 
 ## Download and install
 * IntelliJ Community - https://www.jetbrains.com/idea/download/
+   * if you want, you can apply for a student license to get Intellij Ultimate. You can [apply here](https://www.jetbrains.com/shop/eform/students) for it. Make sure to go to the "Official Document" section and add a picture of your student ID where you are asked for the document
 * GradleRIO - https://github.com/Open-RIO/GradleRIO
 * Github Desktop (get after getting Github account) - https://desktop.github.com/
