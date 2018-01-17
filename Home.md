@@ -1,6 +1,6 @@
 # Welcome to the 2018Season wiki!
 * Team website: http://www.team3926.org
-* Twitter handle: @MPARobotics
+* Twitter handle: [@MPARobotics](https://twitter.com/mparobotics)
 
 ## Coders!  Get busy!
 Here's what everyone on the coding team needs to get started.  Use your MPA school e-mail address to set up accounts.
