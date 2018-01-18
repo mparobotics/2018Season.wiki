@@ -18,5 +18,4 @@ Download [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-d
 * IntelliJ Community - https://www.jetbrains.com/idea/download/
    * if you want, you can apply for a student license to get IntelliJ Ultimate. You can [apply here](https://www.jetbrains.com/shop/eform/students) for it. Make sure to go to the "Official Document" section and add a picture of your student ID where you are asked for the document. As always, use your school email address, not your personal email address.
 * GradleRIO - https://github.com/Open-RIO/GradleRIO
-
-
+* Shuffleboard - https://github.com/wpilibsuite/shuffleboard
