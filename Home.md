@@ -1,4 +1,5 @@
 # Welcome to the 2018Season wiki!
+* [Power Up Manual](https://www.firstinspires.org/resource-library/frc/competition-manual-qa-system)
 * Team website: http://www.team3926.org
 * Twitter handle: [@MPARobotics](https://twitter.com/mparobotics)
 
