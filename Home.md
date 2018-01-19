@@ -6,7 +6,7 @@
 ## Coders!  Get busy!
 Here's what everyone on the coding team needs to get started.  Use your MPA school e-mail address to set up accounts.
 
-Download [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)!  Make sure to disable Java 9 if you have it.
+Download [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)!  Make sure to [disable Java 9](https://machow2.com/how-to-uninstall-java-from-el-capitan/) if you have it. 
 
 #### Logins
 
