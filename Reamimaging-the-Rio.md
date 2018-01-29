@@ -1,4 +1,4 @@
-this is incomplete. I just something down.
+this is incomplete. I just want something down.
 **************************************************
 Important Note!: UNDER NO CIRCUMSTANCES SHOULD YOU USE YOUR MAC FOR THIS. USE OUR WINDOWS COMPUTERS IN THE LAB TO DO THIS. YOU COULD BREAK SOMETHING
 1. download the image (make sure it is the reputable version directly from national instruments)
