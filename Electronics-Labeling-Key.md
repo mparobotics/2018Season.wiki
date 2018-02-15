@@ -1,6 +1,6 @@
 Unique IDs are made up like this:
 
-Type of component - Manufacturer short code - 3 digit incrementing number (zero padded).
+Type of component - Manufacturer short code - 3 digit incrementing number (zero padded).  So for a Talon SRX which we want to number 5 the unique identifier would be **C-TSRX-005**
 
 Types of components are:
 * M = Motor
@@ -16,15 +16,15 @@ Types of components are:
 * W = Wireless Radio
 
 Manufacturer Short Code:
+* AMRL = AndyMark RedLine 775
 * CIM = Regular CIM
 * MCIM = Mini-CIM
-* AMRL = AndyMark RedLine 775
-* TSRX = Talon SRX
-* RRIO = RoboRIO
 * PDP = Power Distribution Panel
-* VRM = Voltage Regulator Module
 * MENC = Magnetic Encoder
+* MSFT = Microsoft
 * OM5N = OpenMesh OM5P-AN Wireless Radio
 * OM5C = OpenMesh OM5P-AC Wireless Radio
+* RRIO = RoboRIO
+* TSRX = Talon SRX
+* VRM = Voltage Regulator Module
 
-So for a Talon SRX which we want to number 5 the unique identifier would be **C-TSRX-005**
