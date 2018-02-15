@@ -21,7 +21,7 @@ Manufacturer Short Code:
 * MCIM = Mini-CIM
 * PDP = Power Distribution Panel
 * MENC = Magnetic Encoder
-* MSFT = Microsoft
+* MSLC = Microsoft Life-Cam HD 3000
 * OM5N = OpenMesh OM5P-AN Wireless Radio
 * OM5C = OpenMesh OM5P-AC Wireless Radio
 * RRIO = RoboRIO
